@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.agroscan.field",
+  "appName": "AgroScan Field",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
